@@ -33,6 +33,9 @@ R package for performing multiple cross-validation iterations to estimate genomi
 
 🔗 Repository: https://github.com/SmaragdaT/CVrep
 
+# Ongoing Projects
+Current development includes tools for:
+
 ### 🐟 DomBreed
 
 Simulation tools for breeding programme design and evaluation of non-additive variance. 
@@ -44,6 +47,8 @@ Simulation tools for breeding programme design and evaluation of non-additive va
 Tools related to effective population size estimation for Atlantic salmon.
 
 🔗 Repository: https://github.com/SmaragdaT/EPopSizeSalmo
+
+Selected repositories will be made public following validation and documentation.
 
 ## Professional Links
 
