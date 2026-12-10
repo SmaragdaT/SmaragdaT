@@ -54,7 +54,7 @@ Selected repositories will be made public following validation and documentation
 - LinkedIn: [www.linkedin.com/in/smaragdatsairidou](https://www.linkedin.com/in/smaragdatsairidou/)  
 
 ## Contact
-📧 Smaragda.Tsairidou@ed.ac.uk 
+📧 Smaragda.Tsairidou@ed.ac.uk<br>
 📧 smaragda.tsairi@gmail.com
 
 ## Current Focus
