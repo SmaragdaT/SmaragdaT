@@ -1,6 +1,6 @@
 # Dr Smaragda Tsairidou
 
-**Lecturer in Data-Driven Innovation & Genetics**
+## **Lecturer in Data-Driven Innovation & Genetics**
 
 Royal (Dick) School of Veterinary Studies<br>
 Division of Global Agriculture and Food Systems<br>
@@ -19,7 +19,7 @@ University of Edinburgh
 
 ---
 
-# Research Software
+## Research Software
 
 ### 🧬 GenEpi
 
