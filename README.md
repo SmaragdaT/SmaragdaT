@@ -19,7 +19,7 @@ University of Edinburgh
 
 ---
 
-##Research Software
+# Research Software
 
 ### 🧬 GenEpi
 
