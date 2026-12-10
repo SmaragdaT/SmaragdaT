@@ -1,16 +1,39 @@
-## Hi there 👋
+Smaragda Tsairidou
+Lecturer in Data-Driven Innovation & Genetics
 
-<!--
-**SmaragdaT/SmaragdaT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Royal (Dick) School of Veterinary Studies, Division of Global Agriculture and Food Systems
 
-Here are some ideas to get you started:
+Research Interests
+Quantitative genetics
+Genomic prediction
+Genetic epidemiology
+Animal breeding
+Data-driven innovation
+Infectious disease genetics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Research Software
+
+GenEpi
+Package for evaluating response to selection for lower susceptibility and infectivity and modelling subsequent epidemic dynamics.
+Repository: https://github.com/SmaragdaT/GenEpi
+
+CVrep
+R package for performing multiple cross-validation iterations to estimate genomic prediction accuracy.
+Repository: https://github.com/SmaragdaT/CVrep
+
+DomBreed
+Simulation tools for breeding programme design and evaluation of non-additive variance. 
+Repository: https://github.com/SmaragdaT/DomBreed
+
+EPopSizeSalmo
+Tools related to effective population size estimation for Atlantic salmon.
+Repository: https://github.com/SmaragdaT/EPopSizeSalmo
+
+Links
+ORCID: [https://orcid.org/YOUR-ORCID](https://orcid.org/0000-0003-0792-9421)
+University Profile: [YOUR-LINK](https://edwebprofiles.ed.ac.uk/profile/dr-smaragda-tsairidou)
+LinkedIn: [www.linkedin.com/in/smaragdatsairidou](https://www.linkedin.com/in/smaragdatsairidou/)  
+
+Contact
+Smaragda.Tsairidou@ed.ac.uk 
+smaragda.tsairi@gmail.com
