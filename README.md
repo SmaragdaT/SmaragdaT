@@ -2,8 +2,8 @@
 
 **Lecturer in Data-Driven Innovation & Genetics**
 
-Royal (Dick) School of Veterinary Studies
-Division of Global Agriculture and Food Systems
+Royal (Dick) School of Veterinary Studies<br>
+Division of Global Agriculture and Food Systems<br>
 University of Edinburgh
 
 ---
