@@ -31,7 +31,7 @@ Repository: https://github.com/SmaragdaT/EPopSizeSalmo
 
 Links
 ORCID: [https://orcid.org/YOUR-ORCID](https://orcid.org/0000-0003-0792-9421)
-University Profile: [YOUR-LINK](https://edwebprofiles.ed.ac.uk/profile/dr-smaragda-tsairidou)
+University Profile: https://edwebprofiles.ed.ac.uk/profile/dr-smaragda-tsairidou  
 LinkedIn: [www.linkedin.com/in/smaragdatsairidou](https://www.linkedin.com/in/smaragdatsairidou/)  
 
 Contact
