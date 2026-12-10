@@ -1,4 +1,4 @@
-# Smaragda Tsairidou
+# Dr Smaragda Tsairidou
 
 **Lecturer in Data-Driven Innovation & Genetics**
 
