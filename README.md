@@ -48,9 +48,7 @@ Tools related to effective population size estimation for Atlantic salmon.
 
 Practical exercises in R for simulating selective breeding programmes
 
-🔗 Repository: https://github.com/SmaragdaT/R-Teaching-Portfolio
-
-
+<br>
 Selected repositories will be made public following validation and documentation.
 
 ## Professional Links
