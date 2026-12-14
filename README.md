@@ -33,12 +33,6 @@ R package for performing multiple cross-validation iterations to estimate genomi
 
 🔗 Repository: https://github.com/SmaragdaT/CVrep
 
-### 💻 R Teaching Portfolio
-
-Practical exercises in R for simulating selective breeding programmes
-
-🔗 Repository: https://github.com/SmaragdaT/R-Teaching-Portfolio
-
 ## Ongoing Projects
 Current development includes tools for:
 
@@ -49,6 +43,13 @@ Simulation tools for breeding programme design and evaluation of non-additive va
 ### 🐟 EPopSizeSalmo
 
 Tools related to effective population size estimation for Atlantic salmon.
+
+### 💻 R Teaching Portfolio
+
+Practical exercises in R for simulating selective breeding programmes
+
+🔗 Repository: https://github.com/SmaragdaT/R-Teaching-Portfolio
+
 
 Selected repositories will be made public following validation and documentation.
 
