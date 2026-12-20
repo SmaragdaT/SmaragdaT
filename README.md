@@ -35,7 +35,7 @@ R package for performing multiple cross-validation iterations to estimate genomi
 
 ### 💻 R Teaching Portfolio
 
-Practical exercises in R for simulating selective breeding programmes.
+Practical R exercises exploring disease data, simulating selective breeding programmes, and applying multi-trait selection to functional traits.
 
 🔗 Repository: https://github.com/SmaragdaT/R-Teaching-Portfolio
 
